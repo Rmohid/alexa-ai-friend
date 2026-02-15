@@ -1,0 +1,56 @@
+{
+    "interactionModel": {
+        "languageModel": {
+            "invocationName": "ai friend",
+            "intents": [
+                {
+                    "name": "AskIntent",
+                    "slots": [
+                        {
+                            "name": "prompt",
+                            "type": "AMAZON.SearchQuery"
+                        }
+                    ],
+                    "samples": [
+                        "what is {prompt}",
+                        "tell me about {prompt}",
+                        "explain {prompt}",
+                        "help me understand {prompt}",
+                        "can you explain {prompt}",
+                        "what do you know about {prompt}",
+                        "describe {prompt}",
+                        "give me information about {prompt}",
+                        "tell me more about {prompt}",
+                        "what can you tell me about {prompt}",
+                        "would you kindly explain {prompt}",
+                        "could you elaborate on {prompt}",
+                        "share your thoughts on {prompt}",
+                        "I'm curious about {prompt}",
+                        "break down {prompt}",
+                        "simplify {prompt}",
+                        "how does {prompt} work",
+                        "what's your take on {prompt}",
+                        "give me the simple version of {prompt}"
+                    ]
+                },
+                {
+                    "name": "AMAZON.StopIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.CancelIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.HelpIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.NavigateHomeIntent",
+                    "samples": []
+                }
+            ],
+            "types": []
+        }
+    }
+}
